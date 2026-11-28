@@ -100,6 +100,16 @@
     "source": "CoinTelegraph"
   },
   {
+    "id": "news_coindesk_2089659d-c615-45f5-ba3e-17d0e9",
+    "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+    "platform": "news",
+    "type": "news",
+    "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+    "timestamp": "2026-11-28T19:06:11Z",
+    "summary": "",
+    "source": "CoinDesk"
+  },
+  {
     "id": "news_coindesk_b4a8103e-465f-4c80-87cc-273ac9",
     "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
     "platform": "news",
@@ -190,14 +200,14 @@
     "source": "CoinDesk"
   },
   {
-    "id": "news_coindesk_52d1f856-8af5-4cb2-bf25-6d6c64",
-    "title": "Injective asks SEC to allow order books for tokenized stock trading",
+    "id": "news_decrypt_https://decrypt.co/?p=384204",
+    "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
     "platform": "news",
     "type": "news",
-    "url": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-    "timestamp": "2026-11-27T11:07:17Z",
-    "summary": "",
-    "source": "CoinDesk"
+    "url": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+    "timestamp": "2026-11-28T18:01:02Z",
+    "summary": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom.",
+    "source": "Decrypt"
   },
   {
     "id": "news_decrypt_https://decrypt.co/?p=384221",
@@ -287,16 +297,6 @@
     "url": "https://decrypt.co/384138/ai-powered-gta-6-pc-ports-now-have-multiplayer-as-modders-unlock-30-and-60-fps",
     "timestamp": "2026-11-27T16:21:40Z",
     "summary": "Modders have added multiplayer to an unofficial PC port and unlocked higher frame rates on jailbroken consoles.",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=362597",
-    "title": "What's on the Ethereum Roadmap: Glamsterdam, Hegot\u00e1 and Beyond",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/resources/whats-on-ethereum-roadmap-glamsterdam-hegota-beyond",
-    "timestamp": "2026-11-27T13:50:04Z",
-    "summary": "Ethereum has rolled out a steady stream of upgrades since 2022. Here\u2019s how those changes fit together\u2014and what\u2019s still ahead.",
     "source": "Decrypt"
   }
 ]
