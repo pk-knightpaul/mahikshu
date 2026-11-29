@@ -100,6 +100,16 @@
     "source": "CoinTelegraph"
   },
   {
+    "id": "news_coindesk_81e68752-5508-4426-aca7-16503e",
+    "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+    "platform": "news",
+    "type": "news",
+    "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+    "timestamp": "2026-11-29T18:27:05Z",
+    "summary": "",
+    "source": "CoinDesk"
+  },
+  {
     "id": "news_coindesk_21c73a15-3247-486b-86b5-c73ba8",
     "title": "Binance founder CZ blasts \u2018outrageously false\u2019 Netflix FTX show \u2018The Altruists\u2019",
     "platform": "news",
@@ -190,14 +200,24 @@
     "source": "CoinDesk"
   },
   {
-    "id": "news_coindesk_55cf8a61-5dd9-49cd-8323-d6f8be",
-    "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
+    "id": "news_decrypt_https://decrypt.co/?p=384229",
+    "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
     "platform": "news",
     "type": "news",
-    "url": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
-    "timestamp": "2026-11-27T11:34:37Z",
-    "summary": "",
-    "source": "CoinDesk"
+    "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+    "timestamp": "2026-11-29T17:01:02Z",
+    "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June\u2019s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
+    "source": "Decrypt"
+  },
+  {
+    "id": "news_decrypt_https://decrypt.co/?p=384225",
+    "title": "What Is Qwen? A Guide to Alibaba\u2019s AI Model Family",
+    "platform": "news",
+    "type": "news",
+    "url": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+    "timestamp": "2026-11-29T16:01:02Z",
+    "summary": "Alibaba\u2019s Qwen family powers everything from pocket-sized chatbots to trillion-parameter AI agents. Here\u2019s how it overtook Meta\u2019s Llama, how its models work, and which ones you should use right now.",
+    "source": "Decrypt"
   },
   {
     "id": "news_decrypt_https://decrypt.co/?p=384204",
@@ -277,26 +297,6 @@
     "url": "https://decrypt.co/384174/us-air-force-hack-cloud-system-air-defense-munitions-data",
     "timestamp": "2026-11-27T17:43:29Z",
     "summary": "The intrusion at Cloud One, discovered during a system upgrade, has prompted a Cyber Command damage assessment and disrupted the platform that runs air-defense radar feeds, munitions tracking and pers...",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=384153",
-    "title": "Nvidia's Blackwell Chips Turn Up in China as Trump Floats Government Stake",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake",
-    "timestamp": "2026-11-27T17:09:30Z",
-    "summary": "Banned Nvidia racks were found at a Shanghai data center tied to Alice Huang, as Trump said the U.S. could still take a stake in the firm.",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=384138",
-    "title": "AI-Powered GTA 6 PC Ports Now Have Multiplayer as Modders Unlock 30 and 60 FPS",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/384138/ai-powered-gta-6-pc-ports-now-have-multiplayer-as-modders-unlock-30-and-60-fps",
-    "timestamp": "2026-11-27T16:21:40Z",
-    "summary": "Modders have added multiplayer to an unofficial PC port and unlocked higher frame rates on jailbroken consoles.",
     "source": "Decrypt"
   }
 ]
