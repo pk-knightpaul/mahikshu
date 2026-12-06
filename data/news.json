@@ -1,6 +1,36 @@
 [
   {
     "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "Here\u2019s what happened in crypto today",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-06T14:20:00Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here\u2019s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-c...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "Payward wins conditional OCC approval for US national trust bank",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-06T14:08:00Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Payward wins conditional OCC approval for US national trust bank\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/me...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/opin",
+    "title": "France\u2019s DeFi liability proposal could leave platforms paying",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-06T14:00:00Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"France\u2019s DeFi liability proposal could leave platforms paying\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
     "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
     "platform": "news",
     "type": "news",
@@ -17,16 +47,6 @@
     "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "timestamp": "2026-12-06T07:40:00Z",
     "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat\" class=\"type:primaryImage\" src=\"https://s3-image...",
-    "source": "CoinTelegraph"
-  },
-  {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "Here\u2019s what happened in crypto today",
-    "platform": "news",
-    "type": "news",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-05T14:31:00Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here\u2019s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-c...",
     "source": "CoinTelegraph"
   },
   {
@@ -80,28 +100,28 @@
     "source": "CoinTelegraph"
   },
   {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "Binance warns Chrome flaw could expose Android users\u2019 saved passwords",
+    "id": "news_coindesk_a957b49c-171b-47d3-a8e7-61009e",
+    "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
     "platform": "news",
     "type": "news",
-    "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-04T21:18:52Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Binance warns Chrome flaw could expose Android users\u2019 saved passwords\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia....",
-    "source": "CoinTelegraph"
+    "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+    "timestamp": "2026-12-06T19:30:00Z",
+    "summary": "",
+    "source": "CoinDesk"
   },
   {
-    "id": "news_cointelegraph_https://cointelegraph.com/inte",
-    "title": "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
+    "id": "news_coindesk_c9e89829-5a54-49ca-82c9-765199",
+    "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
     "platform": "news",
     "type": "news",
-    "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-04T20:39:45Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/me...",
-    "source": "CoinTelegraph"
+    "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+    "timestamp": "2026-12-06T16:31:23Z",
+    "summary": "",
+    "source": "CoinDesk"
   },
   {
     "id": "news_coindesk_a9754220-6517-452c-8a74-db15a9",
-    "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+    "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
     "platform": "news",
     "type": "news",
     "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
@@ -180,24 +200,44 @@
     "source": "CoinDesk"
   },
   {
-    "id": "news_coindesk_45b0d721-3e16-45fb-8635-5ba7b7",
-    "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+    "id": "news_decrypt_https://decrypt.co/?p=384650",
+    "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today\u2014With a Laptop",
     "platform": "news",
     "type": "news",
-    "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-    "timestamp": "2026-12-04T23:51:40Z",
-    "summary": "",
-    "source": "CoinDesk"
+    "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+    "timestamp": "2026-12-06T16:01:03Z",
+    "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
+    "source": "Decrypt"
   },
   {
-    "id": "news_coindesk_7e4b32e1-4c8d-4e18-9e63-c64ab4",
-    "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+    "id": "news_decrypt_https://decrypt.co/?p=384656",
+    "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
     "platform": "news",
     "type": "news",
-    "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
-    "timestamp": "2026-12-04T23:08:22Z",
-    "summary": "",
-    "source": "CoinDesk"
+    "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+    "timestamp": "2026-12-06T15:18:20Z",
+    "summary": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
+    "source": "Decrypt"
+  },
+  {
+    "id": "news_decrypt_https://decrypt.co/?p=384563",
+    "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+    "platform": "news",
+    "type": "news",
+    "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+    "timestamp": "2026-12-06T14:01:02Z",
+    "summary": "Amazon Ergo is a 1.1-trillion-parameter open-weights AI model for software engineering and AI agents. Here's how it works and what it can do.",
+    "source": "Decrypt"
+  },
+  {
+    "id": "news_decrypt_https://decrypt.co/?p=384652",
+    "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+    "platform": "news",
+    "type": "news",
+    "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+    "timestamp": "2026-12-06T11:37:58Z",
+    "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+    "source": "Decrypt"
   },
   {
     "id": "news_decrypt_https://decrypt.co/?p=384641",
@@ -257,46 +297,6 @@
     "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
     "timestamp": "2026-12-04T20:06:06Z",
     "summary": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade.",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=384578",
-    "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
-    "timestamp": "2026-12-04T18:44:59Z",
-    "summary": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=384573",
-    "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
-    "timestamp": "2026-12-04T18:15:47Z",
-    "summary": "Tesla CEO Elon Musk defended Bitcoin\u2019s long-term prospects after warnings about AI\u2019s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two ye...",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=384571",
-    "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
-    "timestamp": "2026-12-04T17:36:03Z",
-    "summary": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=384555",
-    "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
-    "timestamp": "2026-12-04T16:57:10Z",
-    "summary": "Google plans to stop trusting certain digital certificates in March as quantum fears rattle crypto markets. Bitcoin uses a different mathematical curve with the same underlying digital signature algor...",
     "source": "Decrypt"
   }
 ]
