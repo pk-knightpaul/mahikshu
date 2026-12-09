@@ -5,11 +5,24 @@
     "platform": "defillama",
     "type": "high_yield",
     "url": "https://defillama.com/yields",
-    "timestamp": "2026-12-09T07:34:55.965704Z",
-    "summary": "APY: 5.34% | TVL: $973.9M | Chain: Ethereum | Pool: 66985a81-9c51-46ca-9977-42b4fe7bc6df...",
+    "timestamp": "2026-12-09T23:00:48.056942Z",
+    "summary": "APY: 5.36% | TVL: $969.1M | Chain: Ethereum | Pool: 66985a81-9c51-46ca-9977-42b4fe7bc6df...",
     "source": "DeFiLlama",
-    "apy": 5.34,
-    "tvl": 973863412,
+    "apy": 5.36,
+    "tvl": 969145114,
     "chain": "Ethereum"
+  },
+  {
+    "id": "defillama_0e7d0722-9054-4907-8593-567b35",
+    "title": "High Yield: JITOSOL on jito-liquid-staking",
+    "platform": "defillama",
+    "type": "high_yield",
+    "url": "https://defillama.com/yields",
+    "timestamp": "2026-12-09T23:00:48.057002Z",
+    "summary": "APY: 5.38% | TVL: $619.1M | Chain: Solana | Pool: 0e7d0722-9054-4907-8593-567b353c0900...",
+    "source": "DeFiLlama",
+    "apy": 5.38,
+    "tvl": 619102063,
+    "chain": "Solana"
   }
 ]
