@@ -1,82 +1,22 @@
 [
   {
-    "id": "coingecko_pudgy-penguins",
-    "title": "\ud83d\udd25 Trending: Pudgy Penguins (PENGU)",
-    "platform": "coingecko",
-    "type": "trending",
-    "url": "https://www.coingecko.com/en/coins/pudgy-penguins",
-    "timestamp": "2026-12-10T12:43:14.091469Z",
-    "summary": "Market cap rank #140. Price: $0.00000007 BTC. Trending on CoinGecko.",
-    "source": "CoinGecko"
-  },
-  {
-    "id": "coingecko_lighter",
-    "title": "\ud83d\udd25 Trending: Lighter (LIT)",
-    "platform": "coingecko",
-    "type": "trending",
-    "url": "https://www.coingecko.com/en/coins/lighter",
-    "timestamp": "2026-12-10T12:43:14.091498Z",
-    "summary": "Market cap rank #95. Price: $0.00004124 BTC. Trending on CoinGecko.",
-    "source": "CoinGecko"
-  },
-  {
     "id": "coingecko_bitcoin",
     "title": "\ud83d\udd25 Trending: Bitcoin (BTC)",
     "platform": "coingecko",
     "type": "trending",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
-    "timestamp": "2026-12-10T12:43:14.091505Z",
-    "summary": "Market cap rank #1. Price: $1.00101528 BTC. Trending on CoinGecko.",
+    "timestamp": "2026-12-11T06:21:15.632205Z",
+    "summary": "Market cap rank #1. Price: $0.99851634 BTC. Trending on CoinGecko.",
     "source": "CoinGecko"
   },
   {
-    "id": "coingecko_venice-token",
-    "title": "\ud83d\udd25 Trending: Venice Token (VVV)",
+    "id": "coingecko_solana",
+    "title": "\ud83d\udd25 Trending: Solana (SOL)",
     "platform": "coingecko",
     "type": "trending",
-    "url": "https://www.coingecko.com/en/coins/venice-token",
-    "timestamp": "2026-12-10T12:43:14.091509Z",
-    "summary": "Market cap rank #55. Price: $0.00054705 BTC. Trending on CoinGecko.",
-    "source": "CoinGecko"
-  },
-  {
-    "id": "coingecko_extended-2",
-    "title": "\ud83d\udd25 Trending: Extended (XTEN)",
-    "platform": "coingecko",
-    "type": "trending",
-    "url": "https://www.coingecko.com/en/coins/extended-2",
-    "timestamp": "2026-12-10T12:43:14.091512Z",
-    "summary": "Market cap rank #388. Price: $0.00000333 BTC. Trending on CoinGecko.",
-    "source": "CoinGecko"
-  },
-  {
-    "id": "coingecko_saturn",
-    "title": "\ud83d\udd25 Trending: Saturn (STRN)",
-    "platform": "coingecko",
-    "type": "trending",
-    "url": "https://www.coingecko.com/en/coins/saturn",
-    "timestamp": "2026-12-10T12:43:14.091515Z",
-    "summary": "Market cap rank #737. Price: $0.00000245 BTC. Trending on CoinGecko.",
-    "source": "CoinGecko"
-  },
-  {
-    "id": "coingecko_starknet",
-    "title": "\ud83d\udd25 Trending: Starknet (STRK)",
-    "platform": "coingecko",
-    "type": "trending",
-    "url": "https://www.coingecko.com/en/coins/starknet",
-    "timestamp": "2026-12-10T12:43:14.091518Z",
-    "summary": "Market cap rank #110. Price: $0.00000086 BTC. Trending on CoinGecko.",
-    "source": "CoinGecko"
-  },
-  {
-    "id": "coingecko_hyperliquid",
-    "title": "\ud83d\udd25 Trending: Hyperliquid (HYPE)",
-    "platform": "coingecko",
-    "type": "trending",
-    "url": "https://www.coingecko.com/en/coins/hyperliquid",
-    "timestamp": "2026-12-10T12:43:14.091521Z",
-    "summary": "Market cap rank #10. Price: $0.00132555 BTC. Trending on CoinGecko.",
+    "url": "https://www.coingecko.com/en/coins/solana",
+    "timestamp": "2026-12-11T06:21:15.632235Z",
+    "summary": "Market cap rank #7. Price: $0.00123273 BTC. Trending on CoinGecko.",
     "source": "CoinGecko"
   },
   {
@@ -85,48 +25,8 @@
     "platform": "coingecko",
     "type": "trending",
     "url": "https://www.coingecko.com/en/coins/pons",
-    "timestamp": "2026-12-10T12:43:14.091524Z",
-    "summary": "Market cap rank #240. Price: $0.00000278 BTC. Trending on CoinGecko.",
-    "source": "CoinGecko"
-  },
-  {
-    "id": "coingecko_near",
-    "title": "\ud83d\udd25 Trending: NEAR Protocol (NEAR)",
-    "platform": "coingecko",
-    "type": "trending",
-    "url": "https://www.coingecko.com/en/coins/near",
-    "timestamp": "2026-12-10T12:43:14.091527Z",
-    "summary": "Market cap rank #23. Price: $0.00005708 BTC. Trending on CoinGecko.",
-    "source": "CoinGecko"
-  },
-  {
-    "id": "coingecko_arbitrum",
-    "title": "\ud83d\udd25 Trending: Arbitrum (ARB)",
-    "platform": "coingecko",
-    "type": "trending",
-    "url": "https://www.coingecko.com/en/coins/arbitrum",
-    "timestamp": "2026-12-10T12:43:14.091530Z",
-    "summary": "Market cap rank #79. Price: $0.00000210 BTC. Trending on CoinGecko.",
-    "source": "CoinGecko"
-  },
-  {
-    "id": "coingecko_polkadot",
-    "title": "\ud83d\udd25 Trending: Polkadot (DOT)",
-    "platform": "coingecko",
-    "type": "trending",
-    "url": "https://www.coingecko.com/en/coins/polkadot",
-    "timestamp": "2026-12-10T12:43:14.091535Z",
-    "summary": "Market cap rank #65. Price: $0.00001127 BTC. Trending on CoinGecko.",
-    "source": "CoinGecko"
-  },
-  {
-    "id": "coingecko_sui",
-    "title": "\ud83d\udd25 Trending: Sui (SUI)",
-    "platform": "coingecko",
-    "type": "trending",
-    "url": "https://www.coingecko.com/en/coins/sui",
-    "timestamp": "2026-12-10T12:43:14.091538Z",
-    "summary": "Market cap rank #30. Price: $0.00001239 BTC. Trending on CoinGecko.",
+    "timestamp": "2026-12-11T06:21:15.632240Z",
+    "summary": "Market cap rank #286. Price: $0.00000227 BTC. Trending on CoinGecko.",
     "source": "CoinGecko"
   },
   {
@@ -135,18 +35,118 @@
     "platform": "coingecko",
     "type": "trending",
     "url": "https://www.coingecko.com/en/coins/algorand",
-    "timestamp": "2026-12-10T12:43:14.091541Z",
-    "summary": "Market cap rank #70. Price: $0.00000191 BTC. Trending on CoinGecko.",
+    "timestamp": "2026-12-11T06:21:15.632244Z",
+    "summary": "Market cap rank #65. Price: $0.00000215 BTC. Trending on CoinGecko.",
     "source": "CoinGecko"
   },
   {
-    "id": "coingecko_official-trump",
-    "title": "\ud83d\udd25 Trending: Official Trump (TRUMP)",
+    "id": "coingecko_evaa-protocol",
+    "title": "\ud83d\udd25 Trending: EVAA Protocol (EVAA)",
     "platform": "coingecko",
     "type": "trending",
-    "url": "https://www.coingecko.com/en/coins/official-trump",
-    "timestamp": "2026-12-10T12:43:14.091544Z",
-    "summary": "Market cap rank #131. Price: $0.00001574 BTC. Trending on CoinGecko.",
+    "url": "https://www.coingecko.com/en/coins/evaa-protocol",
+    "timestamp": "2026-12-11T06:21:15.632249Z",
+    "summary": "Market cap rank #878. Price: $0.00001625 BTC. Trending on CoinGecko.",
+    "source": "CoinGecko"
+  },
+  {
+    "id": "coingecko_bitway",
+    "title": "\ud83d\udd25 Trending: Bitway (BTW)",
+    "platform": "coingecko",
+    "type": "trending",
+    "url": "https://www.coingecko.com/en/coins/bitway",
+    "timestamp": "2026-12-11T06:21:15.632252Z",
+    "summary": "Market cap rank #30. Price: $0.00007392 BTC. Trending on CoinGecko.",
+    "source": "CoinGecko"
+  },
+  {
+    "id": "coingecko_chainlink",
+    "title": "\ud83d\udd25 Trending: Chainlink (LINK)",
+    "platform": "coingecko",
+    "type": "trending",
+    "url": "https://www.coingecko.com/en/coins/chainlink",
+    "timestamp": "2026-12-11T06:21:15.632254Z",
+    "summary": "Market cap rank #17. Price: $0.00015111 BTC. Trending on CoinGecko.",
+    "source": "CoinGecko"
+  },
+  {
+    "id": "coingecko_pudgy-penguins",
+    "title": "\ud83d\udd25 Trending: Pudgy Penguins (PENGU)",
+    "platform": "coingecko",
+    "type": "trending",
+    "url": "https://www.coingecko.com/en/coins/pudgy-penguins",
+    "timestamp": "2026-12-11T06:21:15.632257Z",
+    "summary": "Market cap rank #143. Price: $0.00000007 BTC. Trending on CoinGecko.",
+    "source": "CoinGecko"
+  },
+  {
+    "id": "coingecko_zetachain",
+    "title": "\ud83d\udd25 Trending: ZetaChain (ZETA)",
+    "platform": "coingecko",
+    "type": "trending",
+    "url": "https://www.coingecko.com/en/coins/zetachain",
+    "timestamp": "2026-12-11T06:21:15.632260Z",
+    "summary": "Market cap rank #361. Price: $0.00000063 BTC. Trending on CoinGecko.",
+    "source": "CoinGecko"
+  },
+  {
+    "id": "coingecko_avalanche-2",
+    "title": "\ud83d\udd25 Trending: Avalanche (AVAX)",
+    "platform": "coingecko",
+    "type": "trending",
+    "url": "https://www.coingecko.com/en/coins/avalanche-2",
+    "timestamp": "2026-12-11T06:21:15.632262Z",
+    "summary": "Market cap rank #29. Price: $0.00011952 BTC. Trending on CoinGecko.",
+    "source": "CoinGecko"
+  },
+  {
+    "id": "coingecko_grvt",
+    "title": "\ud83d\udd25 Trending: GRVT Token (GRVT)",
+    "platform": "coingecko",
+    "type": "trending",
+    "url": "https://www.coingecko.com/en/coins/grvt",
+    "timestamp": "2026-12-11T06:21:15.632268Z",
+    "summary": "Market cap rank #837. Price: $0.00000276 BTC. Trending on CoinGecko.",
+    "source": "CoinGecko"
+  },
+  {
+    "id": "coingecko_venice-token",
+    "title": "\ud83d\udd25 Trending: Venice Token (VVV)",
+    "platform": "coingecko",
+    "type": "trending",
+    "url": "https://www.coingecko.com/en/coins/venice-token",
+    "timestamp": "2026-12-11T06:21:15.632271Z",
+    "summary": "Market cap rank #60. Price: $0.00047299 BTC. Trending on CoinGecko.",
+    "source": "CoinGecko"
+  },
+  {
+    "id": "coingecko_zcash",
+    "title": "\ud83d\udd25 Trending: Zcash (ZEC)",
+    "platform": "coingecko",
+    "type": "trending",
+    "url": "https://www.coingecko.com/en/coins/zcash",
+    "timestamp": "2026-12-11T06:21:15.632273Z",
+    "summary": "Market cap rank #11. Price: $0.01576641 BTC. Trending on CoinGecko.",
+    "source": "CoinGecko"
+  },
+  {
+    "id": "coingecko_quant-network",
+    "title": "\ud83d\udd25 Trending: Quant (QNT)",
+    "platform": "coingecko",
+    "type": "trending",
+    "url": "https://www.coingecko.com/en/coins/quant-network",
+    "timestamp": "2026-12-11T06:21:15.632275Z",
+    "summary": "Market cap rank #46. Price: $0.00242674 BTC. Trending on CoinGecko.",
+    "source": "CoinGecko"
+  },
+  {
+    "id": "coingecko_sui",
+    "title": "\ud83d\udd25 Trending: Sui (SUI)",
+    "platform": "coingecko",
+    "type": "trending",
+    "url": "https://www.coingecko.com/en/coins/sui",
+    "timestamp": "2026-12-11T06:21:15.632278Z",
+    "summary": "Market cap rank #32. Price: $0.00001228 BTC. Trending on CoinGecko.",
     "source": "CoinGecko"
   }
 ]
