@@ -1,28 +1,15 @@
 [
   {
-    "id": "defillama_747c1d2a-c668-4682-b9f9-296708",
-    "title": "High Yield: STETH on lido",
-    "platform": "defillama",
-    "type": "high_yield",
-    "url": "https://defillama.com/yields",
-    "timestamp": "2026-12-19T13:47:45.857636Z",
-    "summary": "APY: 9.27% | TVL: $15083.3M | Chain: Ethereum | Pool: 747c1d2a-c668-4682-b9f9-296708a3dd90...",
-    "source": "DeFiLlama",
-    "apy": 9.27,
-    "tvl": 15083338597,
-    "chain": "Ethereum"
-  },
-  {
     "id": "defillama_66985a81-9c51-46ca-9977-42b4fe",
     "title": "High Yield: SUSDE on ethena-usde",
     "platform": "defillama",
     "type": "high_yield",
     "url": "https://defillama.com/yields",
-    "timestamp": "2026-12-19T13:47:45.857682Z",
-    "summary": "APY: 5.02% | TVL: $819.6M | Chain: Ethereum | Pool: 66985a81-9c51-46ca-9977-42b4fe7bc6df...",
+    "timestamp": "2026-12-19T18:01:33.220804Z",
+    "summary": "APY: 5.02% | TVL: $819.7M | Chain: Ethereum | Pool: 66985a81-9c51-46ca-9977-42b4fe7bc6df...",
     "source": "DeFiLlama",
     "apy": 5.02,
-    "tvl": 819611381,
+    "tvl": 819665721,
     "chain": "Ethereum"
   }
 ]

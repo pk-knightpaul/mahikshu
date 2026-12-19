@@ -100,6 +100,16 @@
     "source": "CoinTelegraph"
   },
   {
+    "id": "news_coindesk_026e786b-1052-46c1-a28b-27d8b4",
+    "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+    "platform": "news",
+    "type": "news",
+    "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+    "timestamp": "2026-12-19T15:00:00Z",
+    "summary": "",
+    "source": "CoinDesk"
+  },
+  {
     "id": "news_coindesk_0450c894-6f04-4146-be16-1cfeff",
     "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
     "platform": "news",
@@ -111,7 +121,7 @@
   },
   {
     "id": "news_coindesk_7c7bee6f-9959-484f-a804-78158f",
-    "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+    "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
     "platform": "news",
     "type": "news",
     "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
@@ -190,14 +200,14 @@
     "source": "CoinDesk"
   },
   {
-    "id": "news_coindesk_1ad6b032-2184-4620-97cf-e52f01",
-    "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+    "id": "news_decrypt_https://decrypt.co/?p=385513",
+    "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
     "platform": "news",
     "type": "news",
-    "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
-    "timestamp": "2026-12-17T21:47:02Z",
-    "summary": "",
-    "source": "CoinDesk"
+    "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+    "timestamp": "2026-12-19T15:01:03Z",
+    "summary": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
+    "source": "Decrypt"
   },
   {
     "id": "news_decrypt_https://decrypt.co/?p=385400",
@@ -287,16 +297,6 @@
     "url": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
     "timestamp": "2026-12-18T10:31:02Z",
     "summary": "The Commerce Secretary faced bipartisan anger at a Senate hearing on chip smuggling, as the attorney general distanced himself from it.",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=385337",
-    "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker\u2019s Reviews Vendor",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-    "timestamp": "2026-12-17T22:59:41Z",
-    "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company\u2019s support staff.",
     "source": "Decrypt"
   }
 ]
