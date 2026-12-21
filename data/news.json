@@ -1,5 +1,35 @@
 [
   {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "Here\u2019s what happened in crypto today",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-21T06:00:00Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here\u2019s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-c...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-21T03:52:03Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.i...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-21T01:32:03Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Microsoft CEO warns AI risks tipping the scales in favor of hackers\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io...",
+    "source": "CoinTelegraph"
+  },
+  {
     "id": "news_cointelegraph_https://cointelegraph.com/maga",
     "title": "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
     "platform": "news",
@@ -17,16 +47,6 @@
     "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "timestamp": "2026-12-20T14:00:00Z",
     "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"How the fight against financial crime is helping criminals\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/ar...",
-    "source": "CoinTelegraph"
-  },
-  {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "Here\u2019s what happened in crypto today",
-    "platform": "news",
-    "type": "news",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-20T12:15:00Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here\u2019s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-c...",
     "source": "CoinTelegraph"
   },
   {
@@ -80,24 +100,44 @@
     "source": "CoinTelegraph"
   },
   {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+    "id": "news_coindesk_fc354f72-c4a9-471f-acf6-fc41e3",
+    "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
     "platform": "news",
     "type": "news",
-    "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-18T21:09:22Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Texas adopts new power grid fees for Bitcoin miners, AI data centers\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.i...",
-    "source": "CoinTelegraph"
+    "url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
+    "timestamp": "2026-12-21T05:56:45Z",
+    "summary": "",
+    "source": "CoinDesk"
   },
   {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+    "id": "news_coindesk_839be839-efa8-4348-aa0b-db3b05",
+    "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
     "platform": "news",
     "type": "news",
-    "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-18T20:49:01Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"French Parliament passes 2027 budget without stablecoin swap tax\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/me...",
-    "source": "CoinTelegraph"
+    "url": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+    "timestamp": "2026-12-21T05:34:26Z",
+    "summary": "",
+    "source": "CoinDesk"
+  },
+  {
+    "id": "news_coindesk_2cd6dabd-a291-4f35-9b7f-96155f",
+    "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+    "platform": "news",
+    "type": "news",
+    "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+    "timestamp": "2026-12-21T05:16:41Z",
+    "summary": "",
+    "source": "CoinDesk"
+  },
+  {
+    "id": "news_coindesk_e6a4522c-bca2-455c-b94b-7c3d89",
+    "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+    "platform": "news",
+    "type": "news",
+    "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+    "timestamp": "2026-12-21T00:22:02Z",
+    "summary": "",
+    "source": "CoinDesk"
   },
   {
     "id": "news_coindesk_764f9c27-6773-4c71-bf1f-3a62ce",
@@ -156,46 +196,6 @@
     "type": "news",
     "url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
     "timestamp": "2026-12-18T19:09:13Z",
-    "summary": "",
-    "source": "CoinDesk"
-  },
-  {
-    "id": "news_coindesk_c7a7ae62-52db-48ae-a693-4d54ba",
-    "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-    "platform": "news",
-    "type": "news",
-    "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
-    "timestamp": "2026-12-18T19:02:37Z",
-    "summary": "",
-    "source": "CoinDesk"
-  },
-  {
-    "id": "news_coindesk_babab894-d380-4b4f-98d7-b34976",
-    "title": "Bitcoin\u2019s year in summary: More pain, less gain",
-    "platform": "news",
-    "type": "news",
-    "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
-    "timestamp": "2026-12-18T12:22:40Z",
-    "summary": "",
-    "source": "CoinDesk"
-  },
-  {
-    "id": "news_coindesk_17d48c83-df19-43fe-b2ea-bd134a",
-    "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-    "platform": "news",
-    "type": "news",
-    "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-    "timestamp": "2026-12-18T10:37:46Z",
-    "summary": "",
-    "source": "CoinDesk"
-  },
-  {
-    "id": "news_coindesk_dacba1af-ae63-4079-94a5-d76dcf",
-    "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-    "platform": "news",
-    "type": "news",
-    "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-    "timestamp": "2026-12-18T07:52:10Z",
     "summary": "",
     "source": "CoinDesk"
   },
