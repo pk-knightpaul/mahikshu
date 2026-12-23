@@ -1,6 +1,36 @@
 [
   {
     "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-22T23:02:28Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Crypto exchange Paribu halts withdrawals after hot wallet incident\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "Here\u2019s what happened in crypto today",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-22T22:41:22Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here\u2019s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-c...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "Gemini expands prediction market business as crypto trading slows",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-22T20:29:20Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Gemini expands prediction market business as crypto trading slows\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/m...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
     "title": "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report",
     "platform": "news",
     "type": "news",
@@ -51,16 +81,6 @@
   },
   {
     "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "Here\u2019s what happened in crypto today",
-    "platform": "news",
-    "type": "news",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-22T13:37:09Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here\u2019s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-c...",
-    "source": "CoinTelegraph"
-  },
-  {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
     "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
     "platform": "news",
     "type": "news",
@@ -80,24 +100,14 @@
     "source": "CoinTelegraph"
   },
   {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+    "id": "news_coindesk_f84e25cf-0fc2-417e-8b21-d5f5b6",
+    "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
     "platform": "news",
     "type": "news",
-    "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-22T12:21:50Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Russia passes bill with up to 5 years in prison for illegal crypto mining\" class=\"type:primaryImage\" src=\"https://s3-images.ctme...",
-    "source": "CoinTelegraph"
-  },
-  {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-    "platform": "news",
-    "type": "news",
-    "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-22T12:01:57Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Banks vs crypto: Who is more resilient to AI and quantum threats?\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/m...",
-    "source": "CoinTelegraph"
+    "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+    "timestamp": "2026-12-22T22:04:29Z",
+    "summary": "",
+    "source": "CoinDesk"
   },
   {
     "id": "news_coindesk_44f7facc-0e56-418c-a1fb-bb8879",
@@ -131,7 +141,7 @@
   },
   {
     "id": "news_coindesk_8a7fa7ef-ce5e-4b9a-a030-4915a8",
-    "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+    "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
     "platform": "news",
     "type": "news",
     "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
@@ -186,16 +196,6 @@
     "type": "news",
     "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
     "timestamp": "2026-12-22T07:55:26Z",
-    "summary": "",
-    "source": "CoinDesk"
-  },
-  {
-    "id": "news_coindesk_1c8dee69-cbad-4627-88ab-723583",
-    "title": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong",
-    "platform": "news",
-    "type": "news",
-    "url": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
-    "timestamp": "2026-12-22T06:27:57Z",
     "summary": "",
     "source": "CoinDesk"
   },
