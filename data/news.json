@@ -1,5 +1,15 @@
 [
   {
+    "id": "news_cointelegraph_https://cointelegraph.com/maga",
+    "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-25T18:00:00Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin went mainstream, but can it stay revolutionary?\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/artic...",
+    "source": "CoinTelegraph"
+  },
+  {
     "id": "news_cointelegraph_https://cointelegraph.com/mark",
     "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
     "platform": "news",
@@ -90,14 +100,14 @@
     "source": "CoinTelegraph"
   },
   {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "Russia\u2019s largest bank Sberbank rolls out crypto trading",
+    "id": "news_coindesk_a1270653-63c3-44f4-b8bd-aaa79b",
+    "title": "Inside Venice, bitcoin pioneer Erik Voorhees\u2019 $1 billion private AI company",
     "platform": "news",
     "type": "news",
-    "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-24T12:24:16Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Russia\u2019s largest bank Sberbank rolls out crypto trading\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/artic...",
-    "source": "CoinTelegraph"
+    "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+    "timestamp": "2026-12-25T17:00:00Z",
+    "summary": "",
+    "source": "CoinDesk"
   },
   {
     "id": "news_coindesk_197d75f4-0954-4e8d-a6d8-9a9187",
@@ -190,14 +200,14 @@
     "source": "CoinDesk"
   },
   {
-    "id": "news_coindesk_8f80de92-6f5b-46bd-a452-8ad27a",
-    "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+    "id": "news_decrypt_https://decrypt.co/?p=385405",
+    "title": "The 10 Most-Hyped Crypto Projects of 2026",
     "platform": "news",
     "type": "news",
-    "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
-    "timestamp": "2026-12-24T07:41:12Z",
-    "summary": "",
-    "source": "CoinDesk"
+    "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+    "timestamp": "2026-12-25T18:01:02Z",
+    "summary": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
+    "source": "Decrypt"
   },
   {
     "id": "news_decrypt_https://decrypt.co/?p=385399",
@@ -287,16 +297,6 @@
     "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
     "timestamp": "2026-12-23T13:16:26Z",
     "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=385612",
-    "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
-    "timestamp": "2026-12-23T12:40:51Z",
-    "summary": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
     "source": "Decrypt"
   }
 ]
