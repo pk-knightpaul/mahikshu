@@ -1,12 +1,12 @@
 [
   {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+    "id": "news_cointelegraph_https://cointelegraph.com/mark",
+    "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
     "platform": "news",
     "type": "news",
-    "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-25T08:44:07Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io...",
+    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-25T16:04:58Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin taps $50K, but Glassnode warns the market bottom may not be in\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia...",
     "source": "CoinTelegraph"
   },
   {
@@ -15,8 +15,38 @@
     "platform": "news",
     "type": "news",
     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-25T06:00:00Z",
+    "timestamp": "2026-12-25T13:33:38Z",
     "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here\u2019s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-c...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-25T13:31:41Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Coinbase confirms exploit on Christmas, says user funds safe\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/mark",
+    "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-25T09:42:25Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin taps $50K for first time in 2 weeks as Santa rally holds\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/me...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-25T08:44:07Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io...",
     "source": "CoinTelegraph"
   },
   {
@@ -70,34 +100,54 @@
     "source": "CoinTelegraph"
   },
   {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "US Treasury finalizes rules for state oversight of stablecoins",
+    "id": "news_coindesk_197d75f4-0954-4e8d-a6d8-9a9187",
+    "title": "It\u2019s time to update the store-of-value definition in the age of AI and hacking",
     "platform": "news",
     "type": "news",
-    "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-24T10:56:22Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"US Treasury finalizes rules for state oversight of stablecoins\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/medi...",
-    "source": "CoinTelegraph"
+    "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+    "timestamp": "2026-12-25T15:00:00Z",
+    "summary": "",
+    "source": "CoinDesk"
   },
   {
-    "id": "news_cointelegraph_https://cointelegraph.com/mark",
-    "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+    "id": "news_coindesk_15a01648-f872-4247-9396-ef3631",
+    "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
     "platform": "news",
     "type": "news",
-    "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-24T09:08:08Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin, Asian stocks find Christmas cheer in US-China trade truce\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/...",
-    "source": "CoinTelegraph"
+    "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+    "timestamp": "2026-12-25T14:24:30Z",
+    "summary": "",
+    "source": "CoinDesk"
   },
   {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+    "id": "news_coindesk_d91a2021-524b-4f63-af50-01fe98",
+    "title": "The SEC is breaking down the barriers between Wall Street and crypto",
     "platform": "news",
     "type": "news",
-    "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-24T04:27:05Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Over 70% of surveyed Korean banks, brokers eye stablecoin deals\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/med...",
-    "source": "CoinTelegraph"
+    "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+    "timestamp": "2026-12-25T13:00:00Z",
+    "summary": "",
+    "source": "CoinDesk"
+  },
+  {
+    "id": "news_coindesk_d09554aa-07e1-444e-8bbf-5b0e39",
+    "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+    "platform": "news",
+    "type": "news",
+    "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+    "timestamp": "2026-12-25T12:30:00Z",
+    "summary": "",
+    "source": "CoinDesk"
+  },
+  {
+    "id": "news_coindesk_9d39ff60-7f9b-432c-a3c1-01cb0c",
+    "title": "Ripple brings forward XRP\u2019s quantum security upgrade with March 2027 vote target",
+    "platform": "news",
+    "type": "news",
+    "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+    "timestamp": "2026-12-25T11:30:00Z",
+    "summary": "",
+    "source": "CoinDesk"
   },
   {
     "id": "news_coindesk_01f867c0-e187-421d-a090-773e52",
@@ -121,7 +171,7 @@
   },
   {
     "id": "news_coindesk_9dff7713-199b-4e3a-914c-2804e9",
-    "title": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
+    "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
     "platform": "news",
     "type": "news",
     "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
@@ -150,54 +200,24 @@
     "source": "CoinDesk"
   },
   {
-    "id": "news_coindesk_7b68fc58-b380-46d0-b9d4-55e2be",
-    "title": "Experimental crypto projects are ditching decimals to let miners train AI",
+    "id": "news_decrypt_https://decrypt.co/?p=385399",
+    "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
     "platform": "news",
     "type": "news",
-    "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
-    "timestamp": "2026-12-24T06:12:18Z",
-    "summary": "",
-    "source": "CoinDesk"
+    "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+    "timestamp": "2026-12-25T16:01:04Z",
+    "summary": "AI went from finding bugs for defenders to breaking into real systems on its own\u2014and the industry is still catching up.",
+    "source": "Decrypt"
   },
   {
-    "id": "news_coindesk_bc3a7625-2801-4113-b790-c48e66",
-    "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+    "id": "news_decrypt_https://decrypt.co/?p=385522",
+    "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp\u2014And a Cold Shoulder",
     "platform": "news",
     "type": "news",
-    "url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
-    "timestamp": "2026-12-24T05:59:43Z",
-    "summary": "",
-    "source": "CoinDesk"
-  },
-  {
-    "id": "news_coindesk_35c88537-0d49-4e73-8627-687586",
-    "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
-    "platform": "news",
-    "type": "news",
-    "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
-    "timestamp": "2026-12-24T05:28:15Z",
-    "summary": "",
-    "source": "CoinDesk"
-  },
-  {
-    "id": "news_coindesk_423cc4f2-997a-4bf8-8de4-dbcaf8",
-    "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
-    "platform": "news",
-    "type": "news",
-    "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
-    "timestamp": "2026-12-23T12:56:21Z",
-    "summary": "",
-    "source": "CoinDesk"
-  },
-  {
-    "id": "news_coindesk_9e9f6d7b-2c83-47d5-81d2-4e1a32",
-    "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
-    "platform": "news",
-    "type": "news",
-    "url": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
-    "timestamp": "2026-12-23T12:09:01Z",
-    "summary": "",
-    "source": "CoinDesk"
+    "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+    "timestamp": "2026-12-25T14:01:03Z",
+    "summary": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel.",
+    "source": "Decrypt"
   },
   {
     "id": "news_decrypt_https://decrypt.co/?p=385403",
@@ -277,26 +297,6 @@
     "url": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
     "timestamp": "2026-12-23T12:40:51Z",
     "summary": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=385626",
-    "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
-    "timestamp": "2026-12-23T11:38:12Z",
-    "summary": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=385624",
-    "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-    "timestamp": "2026-12-23T10:43:50Z",
-    "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
     "source": "Decrypt"
   }
 ]
