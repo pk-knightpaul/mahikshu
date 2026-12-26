@@ -1,5 +1,15 @@
 [
   {
+    "id": "news_cointelegraph_https://cointelegraph.com/maga",
+    "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-26T12:00:00Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"EU\u2019s MiCA crypto register shows cracks 2 years after rollout\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/...",
+    "source": "CoinTelegraph"
+  },
+  {
     "id": "news_cointelegraph_https://cointelegraph.com/news",
     "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
     "platform": "news",
@@ -90,14 +100,14 @@
     "source": "CoinTelegraph"
   },
   {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+    "id": "news_coindesk_575cf9c3-3337-433d-a370-48895f",
+    "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
     "platform": "news",
     "type": "news",
-    "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-24T17:31:54Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Butter Network urges users to revoke token approvals as exploit losses top $3 million\" class=\"type:primaryImage\" src=\"https://s3...",
-    "source": "CoinTelegraph"
+    "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+    "timestamp": "2026-12-26T12:30:00Z",
+    "summary": "",
+    "source": "CoinDesk"
   },
   {
     "id": "news_coindesk_d8b1c4c3-3d6d-4744-8a28-02bd88",
@@ -190,14 +200,14 @@
     "source": "CoinDesk"
   },
   {
-    "id": "news_coindesk_9dff7713-199b-4e3a-914c-2804e9",
-    "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
+    "id": "news_decrypt_https://decrypt.co/?p=385526",
+    "title": "Every AI Tool You Need in 2027",
     "platform": "news",
     "type": "news",
-    "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
-    "timestamp": "2026-12-25T06:12:21Z",
-    "summary": "",
-    "source": "CoinDesk"
+    "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+    "timestamp": "2026-12-26T15:01:03Z",
+    "summary": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.",
+    "source": "Decrypt"
   },
   {
     "id": "news_decrypt_https://decrypt.co/?p=385405",
@@ -287,16 +297,6 @@
     "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
     "timestamp": "2026-12-23T14:34:13Z",
     "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why\u2014and how it works, from issuer to solver to wallet.",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=385630",
-    "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
-    "timestamp": "2026-12-23T13:16:26Z",
-    "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
     "source": "Decrypt"
   }
 ]
