@@ -1,6 +1,16 @@
 [
   {
     "id": "news_cointelegraph_https://cointelegraph.com/maga",
+    "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-26T18:00:00Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"US crypto regulation: The year in review and what\u2019s at stake in 2027\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.i...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/maga",
     "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
     "platform": "news",
     "type": "news",
@@ -90,14 +100,14 @@
     "source": "CoinTelegraph"
   },
   {
-    "id": "news_cointelegraph_https://cointelegraph.com/maga",
-    "title": "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan",
+    "id": "news_coindesk_d73e21ff-86e3-46fa-91b9-7505c2",
+    "title": "Bitcoin\u2019s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
     "platform": "news",
     "type": "news",
-    "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-24T18:00:00Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan\" class=\"type:primaryImage\" src=\"https://s3-images...",
-    "source": "CoinTelegraph"
+    "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+    "timestamp": "2026-12-26T17:30:00Z",
+    "summary": "",
+    "source": "CoinDesk"
   },
   {
     "id": "news_coindesk_575cf9c3-3337-433d-a370-48895f",
@@ -190,14 +200,14 @@
     "source": "CoinDesk"
   },
   {
-    "id": "news_coindesk_2ef8e41d-5fa6-4abd-8258-64ac59",
-    "title": "China moves to ban building, selling and even storing bitcoin mining machines",
+    "id": "news_decrypt_https://decrypt.co/?p=385553",
+    "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
     "platform": "news",
     "type": "news",
-    "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
-    "timestamp": "2026-12-25T06:45:19Z",
-    "summary": "",
-    "source": "CoinDesk"
+    "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+    "timestamp": "2026-12-26T17:01:03Z",
+    "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
+    "source": "Decrypt"
   },
   {
     "id": "news_decrypt_https://decrypt.co/?p=385526",
@@ -287,16 +297,6 @@
     "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
     "timestamp": "2026-12-23T20:01:02Z",
     "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=385634",
-    "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-    "timestamp": "2026-12-23T14:34:13Z",
-    "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why\u2014and how it works, from issuer to solver to wallet.",
     "source": "Decrypt"
   }
 ]
