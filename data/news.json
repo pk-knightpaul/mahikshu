@@ -1,5 +1,25 @@
 [
   {
+    "id": "news_cointelegraph_https://cointelegraph.com/opin",
+    "title": "The West is building walls. Build your plan B first",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-27T14:00:00Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"The West is building walls. Build your plan B first\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-c...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/maga",
+    "title": "Bitcoin\u2019s government adoption came with a hefty price tag in 2026",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-27T12:00:00Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin\u2019s government adoption came with a hefty price tag in 2026\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/m...",
+    "source": "CoinTelegraph"
+  },
+  {
     "id": "news_cointelegraph_https://cointelegraph.com/maga",
     "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
     "platform": "news",
@@ -77,26 +97,6 @@
     "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "timestamp": "2026-12-25T09:42:25Z",
     "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin taps $50K for first time in 2 weeks as Santa rally holds\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/me...",
-    "source": "CoinTelegraph"
-  },
-  {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-    "platform": "news",
-    "type": "news",
-    "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-25T08:44:07Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io...",
-    "source": "CoinTelegraph"
-  },
-  {
-    "id": "news_cointelegraph_https://cointelegraph.com/maga",
-    "title": "6 of the biggest crypto security questions this year",
-    "platform": "news",
-    "type": "news",
-    "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-25T01:49:00Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"6 of the biggest crypto security questions this year\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-...",
     "source": "CoinTelegraph"
   },
   {
@@ -200,6 +200,16 @@
     "source": "CoinDesk"
   },
   {
+    "id": "news_decrypt_https://decrypt.co/?p=385030",
+    "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+    "platform": "news",
+    "type": "news",
+    "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+    "timestamp": "2026-12-27T15:01:03Z",
+    "summary": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure.",
+    "source": "Decrypt"
+  },
+  {
     "id": "news_decrypt_https://decrypt.co/?p=385553",
     "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
     "platform": "news",
@@ -287,16 +297,6 @@
     "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
     "timestamp": "2026-12-23T21:01:03Z",
     "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=385031",
-    "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-    "timestamp": "2026-12-23T20:01:02Z",
-    "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
     "source": "Decrypt"
   }
 ]
