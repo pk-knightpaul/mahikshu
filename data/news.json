@@ -1,5 +1,15 @@
 [
   {
+    "id": "news_cointelegraph_https://cointelegraph.com/maga",
+    "title": "The $10B question: Where is crypto safe after 2026?",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-27T18:00:00Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"The $10B question: Where is crypto safe after 2026?\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-c...",
+    "source": "CoinTelegraph"
+  },
+  {
     "id": "news_cointelegraph_https://cointelegraph.com/opin",
     "title": "The West is building walls. Build your plan B first",
     "platform": "news",
@@ -90,14 +100,14 @@
     "source": "CoinTelegraph"
   },
   {
-    "id": "news_cointelegraph_https://cointelegraph.com/mark",
-    "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+    "id": "news_coindesk_a7741aab-032a-4ee5-a181-f7eb61",
+    "title": "How to talk to journalists: State of Crypto",
     "platform": "news",
     "type": "news",
-    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-25T09:42:25Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin taps $50K for first time in 2 weeks as Santa rally holds\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/me...",
-    "source": "CoinTelegraph"
+    "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+    "timestamp": "2026-12-27T19:30:00Z",
+    "summary": "",
+    "source": "CoinDesk"
   },
   {
     "id": "news_coindesk_d73e21ff-86e3-46fa-91b9-7505c2",
@@ -190,14 +200,14 @@
     "source": "CoinDesk"
   },
   {
-    "id": "news_coindesk_01f867c0-e187-421d-a090-773e52",
-    "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+    "id": "news_decrypt_https://decrypt.co/?p=385032",
+    "title": "The Year in Gaming 2026: AI Changes the Game",
     "platform": "news",
     "type": "news",
-    "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
-    "timestamp": "2026-12-25T09:37:58Z",
-    "summary": "",
-    "source": "CoinDesk"
+    "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
+    "timestamp": "2026-12-27T18:01:03Z",
+    "summary": "From Minecraft mashups to unofficial GTA 6 PC ports, vibe coders used AI to do what publishers wouldn't.",
+    "source": "Decrypt"
   },
   {
     "id": "news_decrypt_https://decrypt.co/?p=385030",
@@ -287,16 +297,6 @@
     "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
     "timestamp": "2026-12-24T14:01:03Z",
     "summary": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=385622",
-    "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-    "timestamp": "2026-12-23T21:01:03Z",
-    "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
     "source": "Decrypt"
   }
 ]
