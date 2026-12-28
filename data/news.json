@@ -1,5 +1,45 @@
 [
   {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "China warns of crypto mining malware targeting AI developers",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-28T08:33:45Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"China warns of crypto mining malware targeting AI developers\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "Here\u2019s what happened in crypto today",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-28T06:00:00Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here\u2019s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-c...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-28T04:50:19Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/me...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/mark",
+    "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-28T03:28:24Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin slips to $48.5K as Christmas rally loses steam again\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/...",
+    "source": "CoinTelegraph"
+  },
+  {
     "id": "news_cointelegraph_https://cointelegraph.com/maga",
     "title": "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest",
     "platform": "news",
@@ -60,44 +100,64 @@
     "source": "CoinTelegraph"
   },
   {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+    "id": "news_coindesk_c8a00d31-ff2b-4048-8698-06513d",
+    "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
     "platform": "news",
     "type": "news",
-    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-25T21:50:46Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Lido operator Launchnodes to exit Ethereum validators following security breach\" class=\"type:primaryImage\" src=\"https://s3-image...",
-    "source": "CoinTelegraph"
+    "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+    "timestamp": "2026-12-28T08:35:30Z",
+    "summary": "",
+    "source": "CoinDesk"
   },
   {
-    "id": "news_cointelegraph_https://cointelegraph.com/maga",
-    "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+    "id": "news_coindesk_2a904538-f1b8-476d-982a-55f4d0",
+    "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
     "platform": "news",
     "type": "news",
-    "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-25T18:00:00Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin went mainstream, but can it stay revolutionary?\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/artic...",
-    "source": "CoinTelegraph"
+    "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+    "timestamp": "2026-12-28T07:54:30Z",
+    "summary": "",
+    "source": "CoinDesk"
   },
   {
-    "id": "news_cointelegraph_https://cointelegraph.com/mark",
-    "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+    "id": "news_coindesk_eeefc63f-a64f-4d39-83b8-147a12",
+    "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
     "platform": "news",
     "type": "news",
-    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-25T16:04:58Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin taps $50K, but Glassnode warns the market bottom may not be in\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia...",
-    "source": "CoinTelegraph"
+    "url": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
+    "timestamp": "2026-12-28T07:07:51Z",
+    "summary": "",
+    "source": "CoinDesk"
   },
   {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "Here\u2019s what happened in crypto today",
+    "id": "news_coindesk_ab83151e-644f-4f94-a6cc-65afc7",
+    "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
     "platform": "news",
     "type": "news",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-25T13:33:38Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here\u2019s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-c...",
-    "source": "CoinTelegraph"
+    "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+    "timestamp": "2026-12-28T05:31:28Z",
+    "summary": "",
+    "source": "CoinDesk"
+  },
+  {
+    "id": "news_coindesk_567d8141-8ad1-4157-a0bd-4f9804",
+    "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+    "platform": "news",
+    "type": "news",
+    "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+    "timestamp": "2026-12-28T05:08:50Z",
+    "summary": "",
+    "source": "CoinDesk"
+  },
+  {
+    "id": "news_coindesk_b13ceddf-10b0-4e84-91f4-52c778",
+    "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+    "platform": "news",
+    "type": "news",
+    "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+    "timestamp": "2026-12-28T04:04:25Z",
+    "summary": "",
+    "source": "CoinDesk"
   },
   {
     "id": "news_coindesk_a7741aab-032a-4ee5-a181-f7eb61",
@@ -136,66 +196,6 @@
     "type": "news",
     "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
     "timestamp": "2026-12-26T02:00:00Z",
-    "summary": "",
-    "source": "CoinDesk"
-  },
-  {
-    "id": "news_coindesk_a1270653-63c3-44f4-b8bd-aaa79b",
-    "title": "Inside Venice, bitcoin pioneer Erik Voorhees\u2019 $1 billion private AI company",
-    "platform": "news",
-    "type": "news",
-    "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
-    "timestamp": "2026-12-25T17:00:00Z",
-    "summary": "",
-    "source": "CoinDesk"
-  },
-  {
-    "id": "news_coindesk_197d75f4-0954-4e8d-a6d8-9a9187",
-    "title": "It\u2019s time to update the store-of-value definition in the age of AI and hacking",
-    "platform": "news",
-    "type": "news",
-    "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
-    "timestamp": "2026-12-25T15:00:00Z",
-    "summary": "",
-    "source": "CoinDesk"
-  },
-  {
-    "id": "news_coindesk_15a01648-f872-4247-9396-ef3631",
-    "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
-    "platform": "news",
-    "type": "news",
-    "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
-    "timestamp": "2026-12-25T14:24:30Z",
-    "summary": "",
-    "source": "CoinDesk"
-  },
-  {
-    "id": "news_coindesk_d91a2021-524b-4f63-af50-01fe98",
-    "title": "The SEC is breaking down the barriers between Wall Street and crypto",
-    "platform": "news",
-    "type": "news",
-    "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
-    "timestamp": "2026-12-25T13:00:00Z",
-    "summary": "",
-    "source": "CoinDesk"
-  },
-  {
-    "id": "news_coindesk_d09554aa-07e1-444e-8bbf-5b0e39",
-    "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-    "platform": "news",
-    "type": "news",
-    "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
-    "timestamp": "2026-12-25T12:30:00Z",
-    "summary": "",
-    "source": "CoinDesk"
-  },
-  {
-    "id": "news_coindesk_9d39ff60-7f9b-432c-a3c1-01cb0c",
-    "title": "Ripple brings forward XRP\u2019s quantum security upgrade with March 2027 vote target",
-    "platform": "news",
-    "type": "news",
-    "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
-    "timestamp": "2026-12-25T11:30:00Z",
     "summary": "",
     "source": "CoinDesk"
   },
