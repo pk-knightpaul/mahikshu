@@ -1,6 +1,76 @@
 [
   {
     "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "Here\u2019s what happened in crypto today",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-30T22:19:54Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here\u2019s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-c...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-30T22:11:27Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Trump signs law banning war, death bets on US prediction markets: Report\" class=\"type:primaryImage\" src=\"https://s3-images.ctmed...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "Fed officials float larger rate hikes as inflation progress stalls",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-30T21:46:13Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Fed officials float larger rate hikes as inflation progress stalls\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-30T20:04:25Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn\" class=\"type:primaryImage\" src=\"https://s3-images.c...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-30T19:38:27Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"New York overhauls stablecoin rules ahead of GENIUS Act rollout\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/med...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-30T19:09:45Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Ethereum researcher claims AI advance that could weaken crypto wallet security\" class=\"type:primaryImage\" src=\"https://s3-images...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
+    "title": "Bittensor co-founder pledges to repay users after $39M hack",
+    "platform": "news",
+    "type": "news",
+    "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "timestamp": "2026-12-30T18:25:50Z",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bittensor co-founder pledges to repay users after $39M hack\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/a...",
+    "source": "CoinTelegraph"
+  },
+  {
+    "id": "news_cointelegraph_https://cointelegraph.com/news",
     "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
     "platform": "news",
     "type": "news",
@@ -30,74 +100,24 @@
     "source": "CoinTelegraph"
   },
   {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "Here\u2019s what happened in crypto today",
+    "id": "news_coindesk_3e64e481-c758-45eb-bce9-3b5dfb",
+    "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
     "platform": "news",
     "type": "news",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-30T13:20:30Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here\u2019s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-c...",
-    "source": "CoinTelegraph"
+    "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+    "timestamp": "2026-12-30T21:43:03Z",
+    "summary": "",
+    "source": "CoinDesk"
   },
   {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+    "id": "news_coindesk_ba976831-45e0-43c5-af0c-c3a8d4",
+    "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
     "platform": "news",
     "type": "news",
-    "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-30T13:07:52Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"US judge freezes approvals for stock perps on Coinbase and Kalshi\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/m...",
-    "source": "CoinTelegraph"
-  },
-  {
-    "id": "news_cointelegraph_https://cointelegraph.com/maga",
-    "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-    "platform": "news",
-    "type": "news",
-    "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-30T13:03:00Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Would Bitcoin survive a zombie apocalypse? Big Questions\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/arti...",
-    "source": "CoinTelegraph"
-  },
-  {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-    "platform": "news",
-    "type": "news",
-    "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-30T11:44:23Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/medi...",
-    "source": "CoinTelegraph"
-  },
-  {
-    "id": "news_cointelegraph_https://cointelegraph.com/maga",
-    "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-    "platform": "news",
-    "type": "news",
-    "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-30T11:00:00Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Three ways crypto could deepen its ties with Wall Street in 2027\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/me...",
-    "source": "CoinTelegraph"
-  },
-  {
-    "id": "news_cointelegraph_https://cointelegraph.com/mark",
-    "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-    "platform": "news",
-    "type": "news",
-    "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-30T10:25:56Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play\" class=\"type:primaryImage\" src=\"https://s3-images.ctmed...",
-    "source": "CoinTelegraph"
-  },
-  {
-    "id": "news_cointelegraph_https://cointelegraph.com/news",
-    "title": "Bittensor stops producing blocks amid suspected crypto exploit",
-    "platform": "news",
-    "type": "news",
-    "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "timestamp": "2026-12-30T10:01:06Z",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bittensor stops producing blocks amid suspected crypto exploit\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/medi...",
-    "source": "CoinTelegraph"
+    "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+    "timestamp": "2026-12-30T19:32:04Z",
+    "summary": "",
+    "source": "CoinDesk"
   },
   {
     "id": "news_coindesk_8be80e03-4824-496d-9611-0eb790",
@@ -180,28 +200,48 @@
     "source": "CoinDesk"
   },
   {
-    "id": "news_coindesk_3a68c0d8-e551-4acf-aba8-20142d",
-    "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
+    "id": "news_decrypt_https://decrypt.co/?p=385846",
+    "title": "Meta\u2019s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
     "platform": "news",
     "type": "news",
-    "url": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
-    "timestamp": "2026-12-30T06:01:00Z",
-    "summary": "",
-    "source": "CoinDesk"
+    "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+    "timestamp": "2026-12-30T20:56:52Z",
+    "summary": "Alexandr Wang called humans \u201cso stupid\u201d and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative",
+    "source": "Decrypt"
   },
   {
-    "id": "news_coindesk_bce8b408-eb6c-4175-bb5c-98c10d",
-    "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+    "id": "news_decrypt_https://decrypt.co/?p=385827",
+    "title": "An Anonymous GitHub User May Have Solved One of Math\u2019s Biggest Problems With Claude",
     "platform": "news",
     "type": "news",
-    "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
-    "timestamp": "2026-12-30T05:47:16Z",
-    "summary": "",
-    "source": "CoinDesk"
+    "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+    "timestamp": "2026-12-30T18:46:04Z",
+    "summary": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic\u2019s Claude having a hand in the proof.",
+    "source": "Decrypt"
+  },
+  {
+    "id": "news_decrypt_https://decrypt.co/?p=385814",
+    "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
+    "platform": "news",
+    "type": "news",
+    "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+    "timestamp": "2026-12-30T17:46:32Z",
+    "summary": "SpaceX reportedly cut off employees\u2019 access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
+    "source": "Decrypt"
+  },
+  {
+    "id": "news_decrypt_https://decrypt.co/?p=385812",
+    "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+    "platform": "news",
+    "type": "news",
+    "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+    "timestamp": "2026-12-30T17:01:02Z",
+    "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
+    "source": "Decrypt"
   },
   {
     "id": "news_decrypt_https://decrypt.co/?p=385809",
-    "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+    "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
     "platform": "news",
     "type": "news",
     "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
@@ -257,46 +297,6 @@
     "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
     "timestamp": "2026-12-29T19:16:03Z",
     "summary": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state\u2014deepening the country's year-long push to build a nation...",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=385758",
-    "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
-    "timestamp": "2026-12-29T18:31:02Z",
-    "summary": "A Financial Conduct Authority survey shows some Britons are ready to hand AI agents investing decisions, while many expect no protection or don't know what would apply to losses.",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=385755",
-    "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
-    "timestamp": "2026-12-29T17:30:20Z",
-    "summary": "Anthropic detailed what Claude Desktop collected from users\u2019 computers, down to whether they ran antivirus software. It hasn\u2019t said how many phones it checked or what data they sent back.",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=385752",
-    "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
-    "timestamp": "2026-12-29T16:34:37Z",
-    "summary": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak\u2014pivoting to share buybacks and staking yield.",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=384816",
-    "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
-    "timestamp": "2026-12-29T12:01:46Z",
-    "summary": "Stablecoin rules took shape and regulators stepped in, but crypto's market structure bill stalled in the Senate before the midterms.",
     "source": "Decrypt"
   }
 ]
