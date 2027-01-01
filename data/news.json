@@ -200,6 +200,16 @@
     "source": "CoinDesk"
   },
   {
+    "id": "news_decrypt_https://decrypt.co/?p=385838",
+    "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+    "platform": "news",
+    "type": "news",
+    "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+    "timestamp": "2027-01-01T18:01:03Z",
+    "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happen...",
+    "source": "Decrypt"
+  },
+  {
     "id": "news_decrypt_https://decrypt.co/?p=385787",
     "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
     "platform": "news",
@@ -287,16 +297,6 @@
     "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
     "timestamp": "2026-12-30T17:01:02Z",
     "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
-    "source": "Decrypt"
-  },
-  {
-    "id": "news_decrypt_https://decrypt.co/?p=385809",
-    "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
-    "platform": "news",
-    "type": "news",
-    "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
-    "timestamp": "2026-12-30T16:36:58Z",
-    "summary": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.",
     "source": "Decrypt"
   }
 ]
